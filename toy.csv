@@ -1,6 +1,6 @@
-number,location
-1.0,bangalore
-2.0,lucknow
-3.0,hyderabad
-,pune
-5.0,Lalli
+name,age,city,score,passed,grade
+Asha,22,Lucknow,78.5,True,B
+Ravi,26,Delhi,66.0,True,B
+Meera,23,Lucknow,91.0,True,A
+Karan,31,Pune,55.5,False,B
+Isha,25,Delhi,83.0,True,A
